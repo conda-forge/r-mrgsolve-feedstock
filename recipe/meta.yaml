@@ -3,7 +3,7 @@
 
 package:
   name: r-mrgsolve
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e07ca06a1f06dcaf29ce4fd9979e99f6e968a9804926a0d5ec5edb9f840f8ebd
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
